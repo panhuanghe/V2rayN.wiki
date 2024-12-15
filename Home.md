@@ -49,7 +49,7 @@ v2rayN 节点
 
 使用教程
 
-接下来的的配置教程我们以fengyeyun的机场节点为例。首先打开软件，主界面如下图：
+接下来的的配置教程我们以fengyeyun的机场节点为例。首先登录机场网站，主界面如下图：
 ![image](https://github.com/user-attachments/assets/a7977f00-c918-40fa-976e-848c5e0ecc41)
 
 
