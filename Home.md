@@ -21,11 +21,17 @@ v2rayN官网下载地址：https://github.com/2dust/v2rayN/releases
 安装包选择
 
 在下载安装包栏中有很多 zip 压缩包选择，我们推荐第一次安装的用户下载 
+
 ●v2rayN-With-Core.zip 压缩包。安装时会自动提示安装[Microsoft .NET 6.0 Desktop Runtime]。
+
 ●v2rayN-With-Core.zip :包含所有Core文件，如您第一次请下载此包
+
 ●v2rayN-With-Core-SelfContained.7z:包含所有Core文件；独立包，不需要下载安装[Microsoft .NET 6.0 Desktop Runtime]
+
 ●v2rayN-32.zip:不包含Core文件
+
 ●v2rayN-arm64.zip:不包含Core文件
+
 软件安装
 ![image](https://github.com/user-attachments/assets/a4d2f323-8e1b-4acd-b579-5f1c907978ae)
 
