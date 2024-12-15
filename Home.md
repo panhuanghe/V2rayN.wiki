@@ -36,7 +36,7 @@ v2rayN官网下载地址：https://github.com/2dust/v2rayN/releases
 v2rayN 节点
 
 在下载好软件并安装成功后，我们还需要获取一个节点才能够正常使用。此类节点又分为自建及购买机场订阅。
-如果想要自建节点可以查看教程：https://clashxhub.com/banwagon-v2ray/。这种一般推荐有点技术能力的同学搭建。一般来说我们推荐新手使用机场订阅服务。
+如果想要自建节点可以查看教程：https://clashxhub.com/banwagon-v2ray/ 。这种一般推荐有点技术能力的同学搭建。一般来说我们推荐新手使用机场订阅服务。
 
 使用教程
 
