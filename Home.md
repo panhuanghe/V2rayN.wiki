@@ -8,8 +8,10 @@ v2rayN 是 v2ray 系列为 Windows 电脑设计开发的图形化操作应用软
 ***
 
 
-v2rayN官网下载地址：https://github.com/2dust/v2rayN/releases
+v2rayN官网下载地址：https://github.com/2dust/v2rayN/releases 
+
 蓝奏云下载地址：https://wwdd.lanzouw.com/iwBkj2hwy6sf
+
 前往官方的下载界面后我们可以看到如下的不同版本号的下载内容。
 ![image](https://github.com/user-attachments/assets/1f857806-e6a2-464a-83db-07d747a885ae)
 
@@ -18,7 +20,8 @@ v2rayN官网下载地址：https://github.com/2dust/v2rayN/releases
 可以看到上图显示当前最新的版本号是6.29，是处于pre-release状态（预发布）。一般来说选择预发布状态的安装包具有最新的功能，但稳定及兼容性较弱，如果下载下来无法使用或者不兼容可以在下载页面往下拉到，找到 Latest 版本（最新发布版）安装。
 安装包选择
 
-在下载安装包栏中有很多 zip 压缩包选择，我们推荐第一次安装的用户下载 v2rayN-With-Core.zip 压缩包。安装时会自动提示安装[Microsoft .NET 6.0 Desktop Runtime]。
+在下载安装包栏中有很多 zip 压缩包选择，我们推荐第一次安装的用户下载 
+●v2rayN-With-Core.zip 压缩包。安装时会自动提示安装[Microsoft .NET 6.0 Desktop Runtime]。
 ●v2rayN-With-Core.zip :包含所有Core文件，如您第一次请下载此包
 ●v2rayN-With-Core-SelfContained.7z:包含所有Core文件；独立包，不需要下载安装[Microsoft .NET 6.0 Desktop Runtime]
 ●v2rayN-32.zip:不包含Core文件
